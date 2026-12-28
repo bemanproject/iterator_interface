@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# Standard answers and internal state managed by Copier
+# _src_path is pinned to the fork carrying the extended template, so that
+# 'copier update' works even when the project was copied from a local checkout.
+# Update with 'make copier-update': the template lives on the copier-extended
+# branch, not in a tag or on the default branch.
+_commit: v2.4.1-89-g1b2a709
+_src_path: https://github.com/steve-downey/exemplar.git
+description: Iterator interface support for ranges and iterators
+maintainer: steve-downey
+minimum_cpp_build_version: '20'
+paper: P2727
+project_name: iterator_interface
+unit_test_library: gtest
+owner: "bemanproject"
+ci_tests_cron: "15 15 * * 1"
+pre_commit_update_cron: "23 13 * * 1"

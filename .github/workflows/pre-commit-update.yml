@@ -5,7 +5,7 @@ name: Weekly pre-commit autoupdate
 on:
   workflow_dispatch:
   schedule:
-    - cron: "45 17 * * 3"
+    - cron: "23 13 * * 1"
 
 permissions:
   contents: read

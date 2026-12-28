@@ -1,0 +1,15 @@
+[project]
+name = "beman-iterator_interface"
+version = "0.1.0"
+description = "Iterator interface support for ranges and iterators"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "cmake==4.3.2",
+    "clang-format==22.1.5",
+    "gcovr>=8.6",
+    "pre-commit>=4.5.1",
+]
